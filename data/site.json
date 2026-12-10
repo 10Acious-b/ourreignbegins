@@ -1,0 +1,261 @@
+{
+ "couple": {
+  "a": "Brandi",
+  "b": "Tenay",
+  "tagline": "Let Our Reign Begin",
+  "invite": "You are cordially, mysteriously invited to Celebrate",
+  "motto": "Tecum vivere amem, tecum obeam libens.",
+  "mottoEn": "With you I would love to live, with you I would gladly die."
+ },
+ "when": {
+  "local": "2027-04-01T16:00",
+  "tz": "America/Los_Angeles",
+  "doors": "4pm"
+ },
+ "venue": {
+  "name": "The Ruins",
+  "address": "570 Roy St, Seattle, WA"
+ },
+ "links": {
+  "rsvp": "https://www.zola.com/wedding/ourreignbegins/rsvp",
+  "registry": "https://www.honeyfund.com/site/barker-hernandez-04-01-2027",
+  "replyBy": "Feburary 20th 2027",
+  "hashtag": "#ourreignbegins"
+ },
+ "door": {
+  "sign": "Welcomes you in",
+  "hint": "An alley. A brass lion. A door that seems to be listening.",
+  "button": "Knock",
+  "zx": 50,
+  "zy": 49
+ },
+ "welcome": {
+  "room": "Prologue",
+  "heading": "Welcome, Esteemed Guest",
+  "paragraphs": [
+   "If you are reading this, you are one of the people who helped make us who we are. Some of you have been with us since a TikTok comment turned into a very long-distance love story, and some of you were recently pulled into the saga. Either way, thank you.",
+   "We are grateful for the rides, the pep talks, the brutally honest opinions and the group chats that never sleep. We got here because of you, and we cannot imagine starting this next chapter without you in the room.",
+   "So come as you are, or better yet, come dramatically dressed. Eat well, dance badly, and cry a little (or a lot) at the vows. Our reign begins on the first of April, and we would be honored to share it with you.",
+   "With all our love, Brandi & Tenay"
+  ],
+  "timelineTitle": "The evening unfolds",
+  "request": "The ceremony is unplugged. Please tuck your phone away for the vows as the gods are watching with us. "
+ },
+ "timeline": [
+  {
+   "time": "4:00",
+   "title": "Guests arrive",
+   "text": "Enter into an evening of whimsy, romance, and dancing!"
+  },
+  {
+   "time": "5:30",
+   "title": "The vows",
+   "text": "Where two individuals become a unit built in love. "
+  },
+  {
+   "time": "6:00",
+   "title": "Cocktails & candlelight",
+   "text": "The spirits start flowing and mischief starts happening. "
+  },
+  {
+   "time": "7:00",
+   "title": "The feast",
+   "text": "Long tables, flickering candles, too much mead."
+  },
+  {
+   "time": "8:30",
+   "title": "Dancing & mischief",
+   "text": "Until the chandeliers beg for mercy."
+  },
+  {
+   "time": "11:30",
+   "title": "The raven calls it",
+   "text": "Farewell all as we seal the night as done."
+  }
+ ],
+ "story": {
+  "room": "Chapter I",
+  "label": "In which two strange hearts collide",
+  "heading": "How We Met",
+  "hint": "Pull a volume from the shelf.",
+  "caption": "A comment. A DM. A plane ticket bought on faith. One question. One answer. One eternity.",
+  "chapters": [
+   {
+    "title": "The Beginning",
+    "note": "They asked to be rejected. The universe had other plans.",
+    "style": "leather",
+    "color": "#5e1a24",
+    "text": "There is a particular kind of cursed confidence that leaves a whole heart in a TikTok comment section. Tenay had it, and used it on a video belonging to a stranger named Brandi, a witchy, gothic baddie they had never met.\n\n\"Please reject me so I can move on.\"\n\nBrandi, who has never once done what she was told, replied in five words: \"Don't tell me what to do.\""
+   },
+   {
+    "title": "The DM",
+    "note": "March 13, 2022",
+    "style": "cloth",
+    "color": "#16322b",
+    "text": "Mere minutes later, Brandi's name appeared in Tenay's DMs. She had studied their whole profile and reached a verdict: crush. A full, documented, zero-shame crush, delivered with no games.\n\nTenay, who had publicly requested rejection moments before, was out of excuses and entirely unwilling to leave. The spell had completed its first turn."
+   },
+   {
+    "title": "The Flight",
+    "note": "May 10, 2022",
+    "style": "worn",
+    "color": "#3b4a2f",
+    "text": "Two weeks after that first message, Brandi booked a flight north. She landed in Seattle and walked toward someone she had only ever known through a screen, with no safety net and a whole week ahead.\n\nSeattle received her with moody skies and an atmosphere that made it obviously, terrifyingly significant."
+   },
+   {
+    "title": "1,140 Miles",
+    "note": "2022 to 2024",
+    "style": "leather",
+    "color": "#2c1a3a",
+    "text": "Seattle broods in the rain while Huntington Beach glitters in eternal sun. It was not a convenient love story, and they did it anyway for two full years, with roughly eleven thousand hours of FaceTime.\n\nThey watched shows on separate couches, ate dinner on separate screens and fell asleep on calls. They carried each other across thousands of miles and never once set the weight down."
+   },
+   {
+    "title": "The Dream Made Real",
+    "note": "December 2024",
+    "style": "cloth",
+    "color": "#1f2d44",
+    "text": "The dream and the love story finally collapsed into each other. Tenay packed up Seattle, and their loyal companion Rhen, and moved south to a life that no longer required an airport.\n\nWaiting there, alongside Brandi, was her son Greyson, who now had a bonus parent in his corner. Tenay did not just move in. They stepped into a family."
+   },
+   {
+    "title": "The Return",
+    "note": "January 2026",
+    "style": "worn",
+    "color": "#4a3412",
+    "text": "A deal on Priceline sent them back to Seattle, and Brandi unknowingly began planning her own proposal. The ring rode in Tenay's bag beside an immense amount of anxiety.\n\nIn front of Pike Place Market, under the shining neon sign, Tenay got down on one knee. She said yes. She did not tell them what to do, not this time."
+   }
+  ]
+ },
+ "gallery": {
+  "heading": "The Illustrated Plates",
+  "label": "Bound in slightly crooked, on purpose",
+  "items": []
+ },
+ "attire": {
+  "room": "Chapter II",
+  "label": "Sartorial advice for the dashing and the deceased",
+  "heading": "What to Wear",
+  "dress": "Whimsical Dark Romantic Royal Renissance",
+  "moodNote": "Think candlelit cathedral meets midnight masquerade. Jewel-toned velvet, Regal patterns, brocades and beaded gowns, corsets and lace, tailcoats and top hats, all in the deep shades of an old oil painting. Then the antiques: pocket watches, silver rings stacked past reason, chains, cameos and a cane with a story. Dark, opulent and a little dangerous, and dressed to be painted into a mural.",
+  "intro": "Velvet, lace, high collars and jewel tones are welcome. We want extravagant attire, not your typical navy suit and summer dress. Dress as though you will be painted into a mural by morning. Add a brooch (or two) if you think this might be \"too much for a wedding.\" It definitely isn't by our standards. ",
+  "note": "Blacks, oxblood, emeralds, esspresso, copper, metallic tones and forest green flatter us all. No white, please. We are not that kind of ghost story.",
+  "swatches": []
+ },
+ "travel": {
+  "room": "Chapter III",
+  "label": "How to find us without getting lost in the woods",
+  "heading": "The Perilous Journey",
+  "plates": [
+   {
+    "title": "Getting there",
+    "text": "Seattle-Tacoma Airport is 30 min from the venue. \n\nIf you would like to choose the local experience adventure. There is a Train that will take you into Seattle from the airport; there you can get on the 1 Monorail to the Space Needle. From there, the Hotels are a 15 min walk, or you can rideshare to your final destination. "
+   },
+   {
+    "title": "Parking & rides",
+    "text": "All of the Hotels we have blocked rooms at are within a 5 min walk to The Ruins. There is paid parking across the street from the venue, and Ubers/Lyfts are available if you are not staying at any of the Hotels. "
+   },
+   {
+    "title": "Where to rest your bones",
+    "text": "Hampton Inn & Suites: courtesy block, group code 906.\nElement Seattle Downtown: $155 to $174 a night.\nFour Points by Sheraton: $135 a night.\nStaypineapple The Maxwell: up to 20% off.\nBook by February 14, 2027.",
+    "links": "Hampton Inn & Suites Seattle Downtown | https://www.hilton.com/en/book/reservation/deeplink/?ctyhocn=SEADTHX&arrivaldate=2027-03-31&departuredate=2027-04-02&srpCodes=LHH906\nElement & Four Points (Marriott group rate) | https://app.marriott.com/resview2?id=1792521713536&key=GRP&app=resvlink\nStaypineapple The Maxwell | https://www.staypineapple.com/the-maxwell-hotel-seattle-wa?selfbook=true&hotel=40432&promo=WED"
+   },
+   {
+    "title": "Fog & footwear",
+    "text": "Seattle in early April is cool and often damp. Bring a layer, and pick shoes that can withstand the damp streets of Seattle. "
+   },
+   {
+    "title": "While you are in town",
+    "text": "Please enjoy the wonders and curiosities that are all around Seattle in your adventure here. We highly recommend exploring the wonders of Pike Place Public Market - the oldest farmers market in America. \nOr find yourself learning about the city underneath the city on a Pioneer Square underground tour. "
+   }
+  ]
+ },
+ "faq": {
+  "room": "Chapter IV",
+  "label": "Questions that keep us up at night",
+  "heading": "Queries & Curiosities",
+  "items": [
+   {
+    "q": "What is the theme?",
+    "a": "A Dark Romantic Whimsical Royal affair. Consider this your formal court summons from the fairies themselves."
+   },
+   {
+    "q": "What should I wear?",
+    "a": "Formal, dark and dramatic, in rich colors and patterns like gold, burgundy and plum. A mood board is posted under \"ATTIRE\". Use this as inspiration for your outfit to come; dress to your most extravagant self! "
+   },
+   {
+    "q": "Is this a child-free wedding?",
+    "a": "\nIt is. We love your children. They are small and full of light and absolutely cannot be here. The only person permitted to have a meltdown tonight is one of us, and we have already decided who.\n \nSecure childcare. Arrive unencumbered. Become ungovernable."
+   },
+   {
+    "q": "Can I bring a plus one?",
+    "a": "If your name appears alongside another's or if it is otherwise mentioned on your invitation, yes, bring them. If it doesn't, then your guest is spiritually welcome, but physically cannot be accommodated."
+   },
+   {
+    "q": "Will there be an open bar?",
+    "a": "\nThe Spirits flow freely as does the bar,  so Yes. Drink freely. Drink joyfully. The bar is open all night and we are not your parents. However, we do have a photographer, and they are very good at their job. Conduct yourself with that knowledge."
+   },
+   {
+    "q": "May I take photos during the ceremony?",
+    "a": "We ask you to put the phone away. Place it in your pocket. Leave it there. The ceremony is unplugged and we hired a professional photographer who is sober and trained and whose arm will not appear like a pale specter in the frame at the exact moment of the vows. Yours will. We have seen it happen. It will not happen here. Thank you. We love you. Phone away please and thank you."
+   },
+   {
+    "q": "What if it rains?",
+    "a": "\nGood. The Venue is completely indoors, and rain on a Romantic Gothic Royal Wedding is not weather; it is ambiance. It is a gift from the universe. We have prayed for it, actually."
+   },
+   {
+    "q": "Can I wear white to this royal event?",
+    "a": "\nAlthough we want you to look absolutely stunning at our wedding, please refrain from any/if not all light colors. Such as white, ivory, champagne, butter yellow, baby blue, blush pink (any pastels or blush tones). This is to maintain the dark aesthetic of our theme. \nIf any of the mentioned colors are in attendance, just know that our wedding party is fully trained and armed with dark colored liquids for you to remain on theme."
+   },
+   {
+    "q": "Where should I stay?",
+    "a": "Hotel room blocks are listed in The Perilous Journey, with booking links. Book by February 14, 2027 please. "
+   },
+   {
+    "q": "When do I need to RSVP by?",
+    "a": "To gladly have your seat reserved for your presence (and your guest), we ask that you submit your response by February 20th. So that the chambers are ready to see your spirit and hear your secrets. "
+   }
+  ],
+  "peepCaption": "A small brass peephole. Surely it is nothing.",
+  "peepReply": "through the peephole, an enormous eye blinks back. Ruby sends her regards.",
+  "scrollTitle": "Answers for our guests"
+ },
+ "rsvp": {
+  "room": "Epilogue",
+  "label": "The final chapter (for now)",
+  "heading": "Répondez, s'il vous plaît",
+  "intro": "Kindly send word by the date below. A raven will carry our thanks to your door.",
+  "gifts": "Your presence is the gift. For the generous, see the link below.",
+  "button": "RSVP on Zola"
+ },
+ "registry": {
+  "room": "Chapter V",
+  "label": "A registry of a different kind",
+  "heading": "The Honeymoon Fund",
+  "intro": "We are not doing a traditional registry. Instead, we are filling a treasure chest for our honeymoon, so that the first chapter of our marriage is an adventure.",
+  "plateTitle": "How it works",
+  "note": "Your presence is the real gift. If you would like to give something, you can contribute any amount toward our honeymoon through our Honeyfund page. There are different options for your choosing!",
+  "button": "Visit our Honeyfund"
+ },
+ "whispers": [],
+ "footer": {
+  "line": "The end, and the beginning",
+  "credits": "Engagement photography by the couple. Photography from Unsplash by Jonathan Gong, Dariia Lemesheva, Den Porvatkin, Eugenia Pan'kiv, Vital Sinkevich, M F, Daniel Espínola and Annie Spratt, Magic Fan, Peter Herrmann, nooooodles 1337, Marek Szturc, Nastia Petruk and Faizan. Wax seal, scrolls, ribbon banner and gilded frames: Adobe Stock."
+ },
+ "images": {
+  "door": "img/door.jpg",
+  "hero": "img/hero-library.jpg",
+  "forest": "img/forest.jpg",
+  "sconce": "img/new-04.jpg",
+  "dome": "img/dome.jpg",
+  "dinner": "img/new-09.jpg",
+  "skull": "img/new-07.jpg",
+  "candle": "img/new-05.jpg",
+  "welcome": "img/new-02.jpg",
+  "lounge": "img/new-06.jpg",
+  "wall1": "img/new-01.jpg",
+  "wall2": "img/eng-02.jpg",
+  "wall3": "img/new-08.jpg",
+  "wall4": "img/new-10.jpg",
+  "wall5": "img/new-11.jpg",
+  "wall6": "img/eng-09.jpg",
+  "mood": "img/moodboard.jpg"
+ }
+}
