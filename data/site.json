@@ -10,7 +10,7 @@
  "when": {
   "local": "2027-04-01T16:00",
   "tz": "America/Los_Angeles",
-  "doors": "4:30 pm"
+  "doors": "Open at 4:30 pm"
  },
  "venue": {
   "name": "The Ruins",
