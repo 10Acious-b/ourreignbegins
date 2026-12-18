@@ -3,14 +3,14 @@
   "a": "Brandi",
   "b": "Tenay",
   "tagline": "Let Our Reign Begin",
-  "invite": "You are cordially, mysteriously invited to Celebrate",
+  "invite": "You are cordially, mysteriously invited to celebrate",
   "motto": "Tecum vivere amem, tecum obeam libens.",
   "mottoEn": "With you I would love to live, with you I would gladly die."
  },
  "when": {
   "local": "2027-04-01T16:00",
   "tz": "America/Los_Angeles",
-  "doors": "4pm"
+  "doors": "4:30 pm"
  },
  "venue": {
   "name": "The Ruins",
@@ -43,19 +43,19 @@
  },
  "timeline": [
   {
-   "time": "4:00",
+   "time": "4:30",
    "title": "Guests arrive",
    "text": "Enter into an evening of whimsy, romance, and dancing!"
   },
   {
-   "time": "5:30",
-   "title": "The vows",
+   "time": "5:25",
+   "title": "The vows begin",
    "text": "Where two individuals become a unit built in love. "
   },
   {
    "time": "6:00",
    "title": "Cocktails & candlelight",
-   "text": "The spirits start flowing and mischief starts happening. "
+   "text": "The spirits start flowing, & mischief starts happening. "
   },
   {
    "time": "7:00",
@@ -85,7 +85,7 @@
     "note": "They asked to be rejected. The universe had other plans.",
     "style": "leather",
     "color": "#5e1a24",
-    "text": "There is a particular kind of cursed confidence that leaves a whole heart in a TikTok comment section. Tenay had it, and used it on a video belonging to a stranger named Brandi, a witchy, gothic baddie they had never met.\n\n\"Please reject me so I can move on.\"\n\nBrandi, who has never once done what she was told, replied in five words: \"Don't tell me what to do.\""
+    "text": "There is a particular kind of cursed confidence that leaves a whole heart in a TikTok comment section. Tenay had it and used it on a video belonging to a stranger named Brandi, a witchy, gothic baddie they had never met.\n\n\"Please reject me so I can move on.\"\n\nBrandi, who has never once done what she was told, replied in five words: \"Don't tell me what to do.\""
    },
    {
     "title": "The DM",
@@ -113,7 +113,7 @@
     "note": "December 2024",
     "style": "cloth",
     "color": "#1f2d44",
-    "text": "The dream and the love story finally collapsed into each other. Tenay packed up Seattle, and their loyal companion Rhen, and moved south to a life that no longer required an airport.\n\nWaiting there, alongside Brandi, was her son Greyson, who now had a bonus parent in his corner. Tenay did not just move in. They stepped into a family."
+    "text": "The dream and the love story finally collapsed into each other. Tenay packed up Seattle and their loyal companion Rhen, and moved south to a life that no longer required an airport.\n\nWaiting there, alongside Brandi, was her son Greyson, who now had a bonus parent in his corner. Tenay did not just move in. They stepped into a family."
    },
    {
     "title": "The Return",
@@ -133,10 +133,10 @@
   "room": "Chapter II",
   "label": "Sartorial advice for the dashing and the deceased",
   "heading": "What to Wear",
-  "dress": "Whimsical Dark Romantic Royal Renissance",
+  "dress": "Whimsical Dark Romantic Royal Renaissance",
   "moodNote": "Think candlelit cathedral meets midnight masquerade. Jewel-toned velvet, Regal patterns, brocades and beaded gowns, corsets and lace, tailcoats and top hats, all in the deep shades of an old oil painting. Then the antiques: pocket watches, silver rings stacked past reason, chains, cameos and a cane with a story. Dark, opulent and a little dangerous, and dressed to be painted into a mural.",
   "intro": "Velvet, lace, high collars and jewel tones are welcome. We want extravagant attire, not your typical navy suit and summer dress. Dress as though you will be painted into a mural by morning. Add a brooch (or two) if you think this might be \"too much for a wedding.\" It definitely isn't by our standards. ",
-  "note": "Blacks, oxblood, emeralds, esspresso, copper, metallic tones and forest green flatter us all. No white, please. We are not that kind of ghost story.",
+  "note": "Blacks, oxblood, emeralds, espresso, copper, metallic tones and forest green flatter us all. No white, please. We are not that kind of ghost story.",
   "swatches": []
  },
  "travel": {
@@ -163,7 +163,7 @@
    },
    {
     "title": "While you are in town",
-    "text": "Please enjoy the wonders and curiosities that are all around Seattle in your adventure here. We highly recommend exploring the wonders of Pike Place Public Market - the oldest farmers market in America. \nOr find yourself learning about the city underneath the city on a Pioneer Square underground tour. "
+    "text": "Please enjoy the wonders and curiosities that are all around Seattle on your adventure here. We highly recommend exploring the wonders of Pike Place Public Market - the oldest farmers market in America. \nOr find yourself learning about the city underneath the city on a Pioneer Square underground tour. "
    }
   ]
  },
@@ -190,11 +190,11 @@
    },
    {
     "q": "Will there be an open bar?",
-    "a": "\nThe Spirits flow freely as does the bar,  so Yes. Drink freely. Drink joyfully. The bar is open all night and we are not your parents. However, we do have a photographer, and they are very good at their job. Conduct yourself with that knowledge."
+    "a": "\nThe Spirits flow freely, as does the bar,  so yes. Drink freely. Drink joyfully. The bar is open all night, and we are not your parents. However, we do have a photographer, and they are very good at their job. Conduct yourself with that knowledge."
    },
    {
     "q": "May I take photos during the ceremony?",
-    "a": "We ask you to put the phone away. Place it in your pocket. Leave it there. The ceremony is unplugged and we hired a professional photographer who is sober and trained and whose arm will not appear like a pale specter in the frame at the exact moment of the vows. Yours will. We have seen it happen. It will not happen here. Thank you. We love you. Phone away please and thank you."
+    "a": "We ask you to put the phone away. Place it in your pocket. Leave it there. The ceremony is unplugged, and we hired a professional photographer who is sober and trained and whose arm will not appear like a pale specter in the frame at the exact moment of the vows. Yours will. We have seen it happen. It will not happen here. Thank you. We love you. Phone away please and thank you."
    },
    {
     "q": "What if it rains?",
@@ -206,7 +206,7 @@
    },
    {
     "q": "Where should I stay?",
-    "a": "Hotel room blocks are listed in The Perilous Journey, with booking links. Book by February 14, 2027 please. "
+    "a": "Hotel room blocks are listed in The Perilous Journey, with booking links. Book by February 14, 2027, please. "
    },
    {
     "q": "When do I need to RSVP by?",
@@ -214,7 +214,7 @@
    }
   ],
   "peepCaption": "A small brass peephole. Surely it is nothing.",
-  "peepReply": "through the peephole, an enormous eye blinks back. Ruby sends her regards.",
+  "peepReply": "Through the peephole, an enormous eye blinks back. Ruby sends her regards.",
   "scrollTitle": "Answers for our guests"
  },
  "rsvp": {
